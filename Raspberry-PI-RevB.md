@@ -7,6 +7,7 @@ Caches:32kB Level 1 and 512kB Level 2 cache memory
 System of chips:   Broadcom BCM2837
 
 RAM:1GB LPDDR2, 900MHz
+
 With 1GB RAM with model3B+, maximum possible RAM memory assigned to GPU is 944MB.
 
 Peripherals:  
