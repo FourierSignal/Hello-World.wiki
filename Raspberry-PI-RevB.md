@@ -10,7 +10,9 @@ RAM:1GB LPDDR2, 900MHz
 
 Peripherals:  
               GPIO 40 pins, HDMI,   3.5mm audio jack,   4X USB 2.0,
+
               Ethernet,  Camera Serial Interface (CSI), Display Serial Interface (DSI).
+
 
              
 
